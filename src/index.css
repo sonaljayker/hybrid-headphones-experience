@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+:root,
+[data-studio-theme="dark"] {
+  color-scheme: dark;
+  --apple-primary: #0066cc;
+  --apple-primary-focus: #0071e3;
+  --apple-primary-on-dark: #2997ff;
+  --bg-studio: #000000;
+  --bg-tile-1: #272729;
+  --bg-tile-2: #2a2a2c;
+  --bg-tile-3: #252527;
+  --text-primary: #ffffff;
+  --text-secondary: #cccccc;
+  --border-hairline: rgba(255, 255, 255, 0.14);
+  --glass-bg: rgba(39, 39, 41, 0.8);
+  --glass-border: rgba(255, 255, 255, 0.12);
+}
+
+[data-studio-theme="light"] {
+  color-scheme: light;
+  --apple-primary: #0066cc;
+  --apple-primary-focus: #0071e3;
+  --apple-primary-on-dark: #2997ff;
+  --bg-studio: #ffffff;
+  --bg-tile-1: #f5f5f7;
+  --bg-tile-2: #ffffff;
+  --bg-tile-3: #f5f5f7;
+  --text-primary: #1d1d1f;
+  --text-secondary: #333333;
+  --border-hairline: #e0e0e0;
+  --glass-bg: rgba(245, 245, 247, 0.8);
+  --glass-border: rgba(0, 0, 0, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-studio);
+  color: var(--text-primary);
+  font-family: "SF Pro Text", "SF Pro Display", system-ui, -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+  font-size: 17px;
+  line-height: 1.47;
+  letter-spacing: -0.374px;
+  overflow-x: clip;
+  scroll-behavior: auto;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.apple-display-hero {
+  font-family: "SF Pro Display", system-ui, -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 1.07;
+  letter-spacing: -0.28px;
+}
+
+.apple-display-lg {
+  font-family: "SF Pro Display", system-ui, -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: 0;
+}
+
+.apple-product-shadow {
+  box-shadow: 3px 5px 30px 0 rgba(0, 0, 0, 0.22);
+}
+
+.apple-btn-active {
+  transition: transform 0.12s ease, background-color 0.15s ease;
+}
+.apple-btn-active:active {
+  transform: scale(0.95);
+}
+.apple-btn-active:focus-visible {
+  outline: 2px solid #0071e3;
+  outline-offset: 2px;
+}
+
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border: 1px solid var(--glass-border);
+}
+
+.studio-gradient-text {
+  color: var(--text-primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
